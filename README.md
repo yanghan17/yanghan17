@@ -52,7 +52,7 @@ Hardware     Raspberry Pi · Edge inference · PC assembly · EPLAN · SolidWork
 
 ## Background
 
-Mechatronics engineering graduate (Monash University Malaysia, AI & robotics specialisation). Currently working in industrial machinery sales covering sheet metal machinery, laser cutting, press brake, and CNC machining — which means I understand the manufacturing problems that AI is being asked to solve, not just the AI side.
+Mechatronics engineering graduate (Monash University, AI & robotics specialisation). Currently working in industrial machinery sales covering sheet metal machinery, laser cutting, press brake, and CNC machining — which means I understand the manufacturing problems that AI is being asked to solve, not just the AI side.
 
 Previously interned at CoinGecko (crypto data ops) and JKS Engineering (electrical CAD). Final year project benchmarked PyTorch vs TinyGrad on Raspberry Pi for edge inference in collaboration with Kommu, an autonomous vehicle startup — one of the earliest comparative studies on TinyGrad before widespread adoption.
 
