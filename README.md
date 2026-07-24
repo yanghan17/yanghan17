@@ -34,7 +34,6 @@ A series of independent projects built to develop and demonstrate core AI engine
 
 🍳 **[LangChain Cooking Assistant](https://github.com/yanghan17/langchain-cooking-assistant)** — Multi-turn cooking chatbot with conversation memory. Builds the same features twice — raw Anthropic SDK first, then LangChain — to show exactly what the framework adds.
 
-☁️ **[AWS Travel Journal](https://github.com/yanghan17/aws-travel-journal)** — CLI travel journal with entries stored in Amazon S3. Claude analyses each entry to extract places, mood, and highlights. Deployable to EC2 for cloud-hosted access from any machine.
 
 ---
 
